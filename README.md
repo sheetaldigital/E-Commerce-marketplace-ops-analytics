@@ -22,3 +22,15 @@ MySQL 8.0 (Views) ---> Python (Pandas/Numpy ETL & RFM) ---> CSV extracts
                                                                -> Power BI 4-page Dashboard
                                                                (DAX Star Schema & Visuals)
 ```
+## Dashboard Overview
+1. **Executive Overview:** High-level KPIs ($10.65M Delivered GMV, 4.16 Avg Review, 91.89% On-Time Rate), 2016–2018 monthly GMV trends, and state-level revenue distribution.
+![Executive Overview](Dashboard/page1_executive_overview.png)
+
+2. **Delivery Delays & CSAT:** Review score decay, detractor share, and 90-day repeat rates segmented across 5 delivery SLA tiers (`Early` to `Severe Delay >7d`).
+![Delivery Delays & CSAT](Dashboard/page2_Delivery%20Delays%20&%20CSAT)
+
+3. **Regional Fulfillment:** State-by-state breakdown comparing seller dispatch days against carrier transit days to isolate logistics bottlenecks.
+![Regional Fulfillment](Dashboard/page3_regional_fulfillment)
+
+4. **Payments & RFM:** Cancellation rates by primary payment type alongside customer volume, revenue, and delay exposure across 5 RFM segments.
+![Payments & RFM](Dashboard/page4_Payments_and_RFM)
